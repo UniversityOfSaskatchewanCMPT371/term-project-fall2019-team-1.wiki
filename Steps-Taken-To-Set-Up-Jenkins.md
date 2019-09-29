@@ -31,4 +31,11 @@
    ```
 ### **Setting Up Jenkins**
 1. Find Jenkins admin password in /var/lib/jenkins/secrets/initialAdminPassword
-2. Login and select reccomended plugins
+2. Login and select recommended plugins
+3. Set up initial admin user
+4. Create all users through **Manage Jenkins**>**Manage Users**>Create User
+
+### **Useful Jenkins Commands**
+* `sudo service jenkins restart`
+* `sudo service jenkins stop`
+* `sudo service jenkins start`

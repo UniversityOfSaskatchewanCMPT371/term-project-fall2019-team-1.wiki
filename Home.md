@@ -19,4 +19,5 @@ medical software, and is based right here in Saskatoon! Our products are used by
 to help improve medical education, training, and healthcare delivery. Two of our current software developers went
 through the CMPT 371 class and will serve as mentors for the student group.
 
-## [Deliverable 1 Artifacts Link](https://drive.google.com/drive/folders/1PLJDqybmrGj5B9EbQV-c8dBWVbPnF-mh)
+## Deliverable Artifacts
+1. **[Deliverable 1 Artifacts Link](https://drive.google.com/drive/folders/1PLJDqybmrGj5B9EbQV-c8dBWVbPnF-mh)**

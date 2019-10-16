@@ -6,7 +6,7 @@
 
 ### **Set Up Jenkins**
 1. Install Jenkins  2.190.1 for Windows. Unzip download and run installer.
-2. Navigate to the Jenkins web portal on port 8080 (<HostName>:8080). You should encounter an initial admin setup login page. Navigate to the given file and login with generated password.
+2. Navigate to the Jenkins web portal on port 8080 (\<HostName\>:8080). You should encounter an initial admin setup login page. Navigate to the given file and login with generated password.
 3. Once logged in, download the suggested plugins.
 4. Once at at the "Create First Admin User" page, create initial user. Save login for future setup.
 5. Once on the Jenkins home screen, plugins are needed to continue. The following plugins can be installed at **Manage Jenkins**>**Manage Plugins**>Available \:
